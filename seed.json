@@ -1,0 +1,14 @@
+{
+  "users/placeholder": { "temp": true, "role": "admin", "email": "admin@omnichat.com" },
+  "conversations/placeholder": { "temp": true },
+  "messages/placeholder": { "temp": true },
+  "customers/placeholder": { "temp": true },
+  "quickReplies/placeholder": { "temp": true },
+  "chatbotFlows/placeholder": { "temp": true },
+  "tags/placeholder": { "temp": true },
+  "ratings/placeholder": { "temp": true },
+  "auditLogs/placeholder": { "temp": true },
+  "systemSettings/whatsapp": { "status": "disconnected", "qrCode": "", "phoneNumber": "" },
+  "systemSettings/openai": { "enabled": false, "apiKey": "" },
+  "systemSettings/geral": { "welcomeMessage": "Olá! Digite 1 para Suporte, 2 para Vendas..." }
+}
